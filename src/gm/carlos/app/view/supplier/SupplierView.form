@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="gm.carlos.app.view.supplier.SupplierView">
+  <grid id="27dc6" layout-manager="CardLayout" hgap="0" vgap="0">
+    <constraints>
+      <xy x="20" y="20" width="500" height="400"/>
+    </constraints>
+    <properties/>
+    <border type="none"/>
+    <children>
+      <grid id="bd3a0" binding="supplierCard" layout-manager="GridLayoutManager" row-count="3" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+        <margin top="10" left="20" bottom="0" right="20"/>
+        <constraints>
+          <card name="supplierCard"/>
+        </constraints>
+        <properties>
+          <background color="-1249812"/>
+        </properties>
+        <border type="none"/>
+        <children>
+          <component id="4067c" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <font name="Roboto" size="16" style="1"/>
+              <foreground color="-16777216"/>
+              <text value="Supplier Infomarion"/>
+            </properties>
+          </component>
+          <grid id="275f7" layout-manager="GridLayoutManager" row-count="2" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+            <margin top="5" left="0" bottom="5" right="0"/>
+            <constraints>
+              <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1249812"/>
+            </properties>
+            <border type="none"/>
+            <children>
+              <scrollpane id="58b4c">
+                <constraints>
+                  <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="7" hsize-policy="7" anchor="0" fill="3" indent="0" use-parent-layout="false">
+                    <preferred-size width="453" height="204"/>
+                  </grid>
+                </constraints>
+                <properties>
+                  <background color="-1249812"/>
+                </properties>
+                <border type="none"/>
+                <children>
+                  <component id="41727" class="javax.swing.JTable" binding="tableSuppliers">
+                    <constraints/>
+                    <properties>
+                      <background color="-1249812"/>
+                    </properties>
+                  </component>
+                </children>
+              </scrollpane>
+              <grid id="57f0b" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="1">
+                <constraints>
+                  <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="2" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties>
+                  <background color="-1249812"/>
+                </properties>
+                <border type="none"/>
+                <children>
+                  <component id="7d765" class="javax.swing.JButton" binding="btnTableGoHome">
+                    <constraints/>
+                    <properties>
+                      <background color="-11711155"/>
+                      <foreground color="-1"/>
+                      <text value="Home"/>
+                    </properties>
+                  </component>
+                  <component id="f2b00" class="javax.swing.JButton" binding="btnTableSupplierDelete">
+                    <constraints/>
+                    <properties>
+                      <background color="-3790808"/>
+                      <foreground color="-1"/>
+                      <text value="Delete"/>
+                    </properties>
+                  </component>
+                </children>
+              </grid>
+            </children>
+          </grid>
+          <grid id="e8790" layout-manager="GridLayoutManager" row-count="3" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+            <margin top="0" left="0" bottom="0" right="0"/>
+            <constraints>
+              <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1249812"/>
+            </properties>
+            <border type="bevel-raised" title="Add Supplier" title-justification="1">
+              <font name="Fira Code" size="12" style="1"/>
+              <title-color color="-16777216"/>
+            </border>
+            <children>
+              <grid id="bbd48" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="0">
+                <constraints>
+                  <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties>
+                  <background color="-1249812"/>
+                </properties>
+                <border type="none">
+                  <title-color color="-4473925"/>
+                </border>
+                <children>
+                  <component id="59c5c" class="javax.swing.JLabel">
+                    <constraints/>
+                    <properties>
+                      <font name="Roboto" size="12" style="1"/>
+                      <foreground color="-16777216"/>
+                      <horizontalAlignment value="2"/>
+                      <text value="Name"/>
+                    </properties>
+                  </component>
+                  <component id="876e5" class="javax.swing.JTextField" binding="txtSupplierName">
+                    <constraints/>
+                    <properties>
+                      <background color="-1249812"/>
+                      <columns value="15"/>
+                      <font name="Fira Code" size="12" style="0"/>
+                      <foreground color="-16777216"/>
+                    </properties>
+                  </component>
+                </children>
+              </grid>
+              <grid id="f8fd0" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="0">
+                <constraints>
+                  <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties>
+                  <background color="-1249812"/>
+                </properties>
+                <border type="none">
+                  <title-color color="-4473925"/>
+                </border>
+                <children>
+                  <component id="9b31" class="javax.swing.JLabel">
+                    <constraints/>
+                    <properties>
+                      <font name="Roboto" size="12" style="1"/>
+                      <foreground color="-16777216"/>
+                      <horizontalAlignment value="2"/>
+                      <text value="Contact"/>
+                    </properties>
+                  </component>
+                  <component id="a0b58" class="javax.swing.JTextField" binding="txtSupplierContact">
+                    <constraints/>
+                    <properties>
+                      <background color="-1249812"/>
+                      <columns value="15"/>
+                      <font name="Fira Code" size="12" style="0"/>
+                      <foreground color="-16777216"/>
+                      <text value=""/>
+                    </properties>
+                  </component>
+                </children>
+              </grid>
+              <grid id="5072d" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="0">
+                <constraints>
+                  <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties>
+                  <background color="-1249812"/>
+                </properties>
+                <border type="none">
+                  <title-color color="-4473925"/>
+                </border>
+                <children>
+                  <component id="9d59d" class="javax.swing.JButton" binding="btnFormSupplierSave">
+                    <constraints/>
+                    <properties>
+                      <background color="-13730510"/>
+                      <foreground color="-1"/>
+                      <text value="save"/>
+                    </properties>
+                  </component>
+                  <component id="12400" class="javax.swing.JButton" binding="btnFormSupplierUpdate">
+                    <constraints/>
+                    <properties>
+                      <background color="-15374912"/>
+                      <foreground color="-1"/>
+                      <text value="update"/>
+                    </properties>
+                  </component>
+                  <component id="67125" class="javax.swing.JButton" binding="btnFormSupplierClean">
+                    <constraints/>
+                    <properties>
+                      <background color="-19712"/>
+                      <foreground color="-1"/>
+                      <text value="clean"/>
+                    </properties>
+                  </component>
+                </children>
+              </grid>
+            </children>
+          </grid>
+        </children>
+      </grid>
+    </children>
+  </grid>
+</form>

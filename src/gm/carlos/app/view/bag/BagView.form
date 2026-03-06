@@ -1,0 +1,506 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="gm.carlos.app.view.bag.BagView">
+  <grid id="27dc6" layout-manager="CardLayout" hgap="0" vgap="0">
+    <constraints>
+      <xy x="20" y="20" width="932" height="514"/>
+    </constraints>
+    <properties/>
+    <border type="none"/>
+    <children>
+      <grid id="2c9a0" binding="bagCard" layout-manager="FormLayout">
+        <rowspec value="center:max(d;4px):noGrow"/>
+        <rowspec value="top:4dlu:noGrow"/>
+        <rowspec value="center:max(d;4px):noGrow"/>
+        <rowspec value="top:4dlu:noGrow"/>
+        <rowspec value="center:max(d;4px):noGrow"/>
+        <rowspec value="top:4dlu:noGrow"/>
+        <rowspec value="center:max(d;4px):noGrow"/>
+        <rowspec value="top:4dlu:noGrow"/>
+        <rowspec value="center:max(d;4px):noGrow"/>
+        <colspec value="fill:932px:grow"/>
+        <constraints>
+          <card name="bagCard"/>
+        </constraints>
+        <properties>
+          <background color="-1249812"/>
+        </properties>
+        <border type="none"/>
+        <children>
+          <grid id="d452" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="1">
+            <constraints>
+              <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+              <forms/>
+            </constraints>
+            <properties>
+              <background color="-1249812"/>
+            </properties>
+            <border type="none"/>
+            <children>
+              <component id="5a880" class="javax.swing.JLabel">
+                <constraints/>
+                <properties>
+                  <font name="Roboto" size="14" style="1"/>
+                  <foreground color="-16777216"/>
+                  <text value="Form Bag"/>
+                </properties>
+              </component>
+            </children>
+          </grid>
+          <grid id="a0c55" layout-manager="GridLayoutManager" row-count="3" column-count="1" same-size-horizontally="true" same-size-vertically="true" hgap="-1" vgap="-1">
+            <margin top="0" left="0" bottom="0" right="0"/>
+            <constraints>
+              <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+              <forms defaultalign-horz="false" defaultalign-vert="false"/>
+            </constraints>
+            <properties>
+              <background color="-1249812"/>
+            </properties>
+            <border type="none" title="General Informartion">
+              <font name="Roboto" size="12" style="1"/>
+            </border>
+            <children>
+              <grid id="1b66b" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="0">
+                <constraints>
+                  <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="8" fill="2" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties>
+                  <background color="-1249812"/>
+                </properties>
+                <border type="none"/>
+                <children>
+                  <grid id="88b2b" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="0">
+                    <constraints/>
+                    <properties>
+                      <background color="-1249812"/>
+                    </properties>
+                    <border type="none"/>
+                    <children>
+                      <component id="9cf60" class="javax.swing.JLabel">
+                        <constraints/>
+                        <properties>
+                          <font name="Roboto" size="12" style="1"/>
+                          <foreground color="-16777216"/>
+                          <text value="Choose Location"/>
+                        </properties>
+                      </component>
+                      <component id="49ce5" class="javax.swing.JComboBox" binding="cbLocation">
+                        <constraints/>
+                        <properties>
+                          <background color="-1249812"/>
+                          <font name="Fira Code" size="12" style="0"/>
+                          <foreground color="-16777216"/>
+                          <model/>
+                        </properties>
+                      </component>
+                    </children>
+                  </grid>
+                  <grid id="17a3d" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="0">
+                    <constraints/>
+                    <properties>
+                      <background color="-1249812"/>
+                    </properties>
+                    <border type="none"/>
+                    <children>
+                      <component id="9e4cb" class="javax.swing.JLabel">
+                        <constraints/>
+                        <properties>
+                          <font name="Roboto" size="12" style="1"/>
+                          <foreground color="-16777216"/>
+                          <text value="Choose Supplier"/>
+                        </properties>
+                      </component>
+                      <component id="a87e6" class="javax.swing.JComboBox" binding="cbSupplier">
+                        <constraints/>
+                        <properties>
+                          <background color="-1249812"/>
+                          <font name="Fira Code" size="12" style="0"/>
+                          <foreground color="-16777216"/>
+                        </properties>
+                      </component>
+                    </children>
+                  </grid>
+                </children>
+              </grid>
+              <grid id="434b3" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="0">
+                <constraints>
+                  <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties>
+                  <background color="-1249812"/>
+                </properties>
+                <border type="none"/>
+                <children>
+                  <grid id="3ac2b" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="0">
+                    <constraints/>
+                    <properties>
+                      <background color="-1249812"/>
+                    </properties>
+                    <border type="none"/>
+                    <children>
+                      <component id="df0e4" class="javax.swing.JLabel">
+                        <constraints/>
+                        <properties>
+                          <font name="Roboto" size="12" style="1"/>
+                          <foreground color="-16777216"/>
+                          <text value="Code"/>
+                        </properties>
+                      </component>
+                      <component id="ca35e" class="javax.swing.JTextField" binding="txtCode">
+                        <constraints/>
+                        <properties>
+                          <background color="-1"/>
+                          <columns value="12"/>
+                          <font name="Fira Code" size="12" style="0"/>
+                          <foreground color="-16777216"/>
+                        </properties>
+                      </component>
+                      <grid id="55444" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="0">
+                        <constraints/>
+                        <properties>
+                          <background color="-1249812"/>
+                        </properties>
+                        <border type="none"/>
+                        <children>
+                          <component id="cd5ba" class="javax.swing.JLabel">
+                            <constraints/>
+                            <properties>
+                              <font name="Roboto" size="12" style="1"/>
+                              <foreground color="-16777216"/>
+                              <text value="Last Code"/>
+                            </properties>
+                          </component>
+                          <component id="b3a77" class="javax.swing.JTextField" binding="txtLastCode">
+                            <constraints/>
+                            <properties>
+                              <background color="-1"/>
+                              <columns value="12"/>
+                              <editable value="false"/>
+                              <font name="Fira Code" size="12" style="1"/>
+                              <foreground color="-16777216"/>
+                            </properties>
+                          </component>
+                        </children>
+                      </grid>
+                    </children>
+                  </grid>
+                  <grid id="2e85c" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="0">
+                    <constraints/>
+                    <properties>
+                      <background color="-1249812"/>
+                    </properties>
+                    <border type="none"/>
+                    <children>
+                      <component id="421c5" class="javax.swing.JLabel">
+                        <constraints/>
+                        <properties>
+                          <font name="Roboto" size="12" style="1"/>
+                          <foreground color="-16777216"/>
+                          <text value="Model"/>
+                        </properties>
+                      </component>
+                      <component id="80e2a" class="javax.swing.JComboBox" binding="cbModel">
+                        <constraints/>
+                        <properties>
+                          <background color="-1249812"/>
+                          <font name="Fira Code" size="12" style="0"/>
+                          <foreground color="-16777216"/>
+                          <model/>
+                        </properties>
+                      </component>
+                    </children>
+                  </grid>
+                </children>
+              </grid>
+              <grid id="c40dd" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="0">
+                <constraints>
+                  <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties>
+                  <background color="-1249812"/>
+                </properties>
+                <border type="none"/>
+                <children>
+                  <grid id="33637" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="0">
+                    <constraints/>
+                    <properties>
+                      <background color="-1249812"/>
+                    </properties>
+                    <border type="none"/>
+                    <children>
+                      <component id="57960" class="javax.swing.JLabel">
+                        <constraints/>
+                        <properties>
+                          <font name="Roboto" size="12" style="1"/>
+                          <foreground color="-16777216"/>
+                          <text value="Date Entry"/>
+                        </properties>
+                      </component>
+                      <component id="4ac59" class="com.github.lgooddatepicker.components.DatePicker" binding="dpDateEntry">
+                        <constraints/>
+                        <properties>
+                          <background color="-1"/>
+                          <font name="Fira Code" size="12" style="0"/>
+                          <foreground color="-16777216"/>
+                        </properties>
+                      </component>
+                    </children>
+                  </grid>
+                  <grid id="b82df" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="0">
+                    <constraints/>
+                    <properties>
+                      <background color="-1249812"/>
+                    </properties>
+                    <border type="none"/>
+                    <children>
+                      <component id="8e827" class="javax.swing.JLabel">
+                        <constraints/>
+                        <properties>
+                          <font name="Roboto" size="12" style="1"/>
+                          <foreground color="-16777216"/>
+                          <text value="Status"/>
+                        </properties>
+                      </component>
+                      <component id="c071f" class="javax.swing.JComboBox" binding="cbStatus">
+                        <constraints/>
+                        <properties>
+                          <background color="-1249812"/>
+                          <font name="Fira Code" size="12" style="0"/>
+                          <foreground color="-16777216"/>
+                          <model/>
+                        </properties>
+                      </component>
+                    </children>
+                  </grid>
+                </children>
+              </grid>
+            </children>
+          </grid>
+          <grid id="3e274" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="0">
+            <constraints>
+              <grid row="4" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+              <forms defaultalign-vert="false"/>
+            </constraints>
+            <properties>
+              <background color="-1249812"/>
+            </properties>
+            <border type="none" title="Stock">
+              <font name="Roboto" size="12" style="1"/>
+            </border>
+            <children>
+              <grid id="7f3f6" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="0">
+                <constraints/>
+                <properties>
+                  <background color="-1249812"/>
+                </properties>
+                <border type="none"/>
+                <children>
+                  <component id="5d3f" class="javax.swing.JLabel">
+                    <constraints/>
+                    <properties>
+                      <font name="Roboto" size="12" style="1"/>
+                      <foreground color="-16777216"/>
+                      <text value="Quantity"/>
+                    </properties>
+                  </component>
+                  <component id="da48a" class="javax.swing.JSpinner" binding="spQuantity">
+                    <constraints/>
+                    <properties>
+                      <background color="-1249812"/>
+                      <font name="Fira Code" size="12" style="0"/>
+                      <foreground color="-16777216"/>
+                    </properties>
+                  </component>
+                </children>
+              </grid>
+              <grid id="75a79" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="0">
+                <constraints/>
+                <properties>
+                  <background color="-1249812"/>
+                </properties>
+                <border type="none"/>
+                <children>
+                  <component id="b97d0" class="javax.swing.JLabel">
+                    <constraints/>
+                    <properties>
+                      <font name="Roboto" size="12" style="1"/>
+                      <foreground color="-16777216"/>
+                      <text value="Price"/>
+                    </properties>
+                  </component>
+                  <component id="30e53" class="javax.swing.JSpinner" binding="spPrice">
+                    <constraints/>
+                    <properties>
+                      <background color="-1249812"/>
+                      <font name="Fira Code" size="12" style="0"/>
+                      <foreground color="-16777216"/>
+                    </properties>
+                  </component>
+                </children>
+              </grid>
+            </children>
+          </grid>
+          <grid id="e5821" layout-manager="GridLayoutManager" row-count="2" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+            <margin top="0" left="0" bottom="0" right="0"/>
+            <constraints>
+              <grid row="6" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+              <forms defaultalign-horz="false" defaultalign-vert="false"/>
+            </constraints>
+            <properties>
+              <background color="-1249812"/>
+            </properties>
+            <border type="none" title="Technical Sheet">
+              <font name="Roboto" size="12" style="1"/>
+            </border>
+            <children>
+              <grid id="1aeca" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="0">
+                <constraints>
+                  <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties>
+                  <background color="-1249812"/>
+                </properties>
+                <border type="none"/>
+                <children>
+                  <grid id="d6442" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="0">
+                    <constraints/>
+                    <properties>
+                      <background color="-1249812"/>
+                    </properties>
+                    <border type="none"/>
+                    <children>
+                      <component id="39eee" class="javax.swing.JLabel">
+                        <constraints/>
+                        <properties>
+                          <font name="Roboto" size="12" style="1"/>
+                          <foreground color="-16777216"/>
+                          <text value="weight"/>
+                        </properties>
+                      </component>
+                      <component id="7f8ca" class="javax.swing.JSpinner" binding="spWeight">
+                        <constraints/>
+                        <properties>
+                          <background color="-1249812"/>
+                          <enabled value="true"/>
+                          <font name="Fira Code" size="12" style="0"/>
+                          <foreground color="-16777216"/>
+                        </properties>
+                      </component>
+                    </children>
+                  </grid>
+                  <grid id="dddd2" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="0">
+                    <constraints/>
+                    <properties>
+                      <background color="-1249812"/>
+                    </properties>
+                    <border type="none"/>
+                    <children>
+                      <component id="f6dc0" class="javax.swing.JLabel">
+                        <constraints/>
+                        <properties>
+                          <font name="Roboto" size="12" style="1"/>
+                          <foreground color="-16777216"/>
+                          <text value="Material"/>
+                        </properties>
+                      </component>
+                      <component id="dda7c" class="javax.swing.JComboBox" binding="cbMaterial">
+                        <constraints/>
+                        <properties>
+                          <background color="-1249812"/>
+                          <font name="Fira Code" size="12" style="0"/>
+                          <foreground color="-16777216"/>
+                        </properties>
+                      </component>
+                    </children>
+                  </grid>
+                </children>
+              </grid>
+              <grid id="79b61" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="0">
+                <constraints>
+                  <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties>
+                  <background color="-1249812"/>
+                </properties>
+                <border type="none"/>
+                <children>
+                  <grid id="b9bf9" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="0">
+                    <constraints/>
+                    <properties>
+                      <background color="-1249812"/>
+                    </properties>
+                    <border type="none"/>
+                    <children>
+                      <component id="ac681" class="javax.swing.JLabel">
+                        <constraints/>
+                        <properties>
+                          <font name="Roboto" size="12" style="1"/>
+                          <foreground color="-16777216"/>
+                          <text value="Color"/>
+                        </properties>
+                      </component>
+                      <component id="f92c6" class="javax.swing.JComboBox" binding="cbColor">
+                        <constraints/>
+                        <properties>
+                          <background color="-1249812"/>
+                          <font name="Fira Code" size="12" style="0"/>
+                          <foreground color="-16777216"/>
+                        </properties>
+                      </component>
+                    </children>
+                  </grid>
+                </children>
+              </grid>
+            </children>
+          </grid>
+          <grid id="c9474" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="1">
+            <constraints>
+              <grid row="8" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+              <forms defaultalign-horz="false" defaultalign-vert="false"/>
+            </constraints>
+            <properties>
+              <background color="-1249812"/>
+            </properties>
+            <border type="none"/>
+            <children>
+              <component id="baaed" class="javax.swing.JButton" binding="btnSave">
+                <constraints/>
+                <properties>
+                  <background color="-13730510"/>
+                  <font name="Roboto" size="12" style="0"/>
+                  <foreground color="-1"/>
+                  <text value="Save"/>
+                </properties>
+              </component>
+              <component id="35c6c" class="javax.swing.JButton" binding="btnUpdate">
+                <constraints/>
+                <properties>
+                  <background color="-15374912"/>
+                  <font name="Roboto" size="12" style="1"/>
+                  <foreground color="-1"/>
+                  <text value="Update"/>
+                </properties>
+              </component>
+              <component id="cd8d8" class="javax.swing.JButton" binding="btnClean">
+                <constraints/>
+                <properties>
+                  <background color="-19712"/>
+                  <font name="Roboto" size="12" style="1"/>
+                  <foreground color="-1"/>
+                  <text value="Clean"/>
+                </properties>
+              </component>
+              <component id="7fc63" class="javax.swing.JButton" binding="btnHome">
+                <constraints/>
+                <properties>
+                  <background color="-11711155"/>
+                  <foreground color="-1"/>
+                  <text value="Home"/>
+                </properties>
+              </component>
+            </children>
+          </grid>
+        </children>
+      </grid>
+    </children>
+  </grid>
+</form>
