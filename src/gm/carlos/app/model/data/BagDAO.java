@@ -124,6 +124,7 @@ public class BagDAO implements IBagDAO {
         List<Document> criterios = new ArrayList<>();
 
         criterios.add(new Document("code",new Document("$regex","/*"+text+"/*")));
+        criterios.add(new Document("status", text));
 
         Document query = new Document("$or", criterios);
 

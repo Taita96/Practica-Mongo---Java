@@ -15,13 +15,12 @@ public class SupplierService {
 
     public void save(Supplier supplier) {
 
-        Supplier existing = supplierDAO.findByNameAndContact(
-                supplier.getName(),
+        Supplier existing = supplierDAO.getByContact(
                 supplier.getContact()
         );
 
         if (existing != null){
-            Utilities.showErrorAlert("Supplier already exists");
+            Utilities.showErrorAlert("Email already exists");
             return;
         }
 
@@ -42,13 +41,12 @@ public class SupplierService {
             return;
         }
 
-        Supplier existing = supplierDAO.findByNameAndContact(
-                supplier.getName(),
+        Supplier existing = supplierDAO.getByContact(
                 supplier.getContact()
         );
 
         if (existing != null){
-            Utilities.showErrorAlert("Supplier already exists");
+            Utilities.showErrorAlert("Email already exists");
             return;
         }
 

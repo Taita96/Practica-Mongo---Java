@@ -1,7 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="122ab849-5ec1-4375-987b-d95f93a315b0" name="Default Changelist" comment="" />
+    <list default="true" id="122ab849-5ec1-4375-987b-d95f93a315b0" name="Default Changelist" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Practica-UD4-carlosGonzalez/gm/carlos/app/model/data/BagDAO.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Practica-UD4-carlosGonzalez/gm/carlos/app/model/data/BagDAO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/gm/carlos/app/controller/bag/BagController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/gm/carlos/app/controller/bag/BagController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/gm/carlos/app/model/Entity/Location.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/gm/carlos/app/model/Entity/Location.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/gm/carlos/app/model/Entity/Supplier.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/gm/carlos/app/model/Entity/Supplier.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/gm/carlos/app/model/data/BagDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/gm/carlos/app/model/data/BagDAO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/gm/carlos/app/model/service/SupplierService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/gm/carlos/app/model/service/SupplierService.java" afterDir="false" />
+    </list>
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -30,8 +39,12 @@
       </list>
     </option>
   </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
   <component name="ProjectId" id="3AOSw1K6SyRbLKvDAF2qRagVI1u" />
   <component name="PropertiesComponent">
+    <property name="SHARE_PROJECT_CONFIGURATION_FILES" value="true" />
     <property name="UI_DESIGNER_EDITOR_MODE.UIDesignerToolWindowManager.WIDTH" value="380" />
     <property name="WebServerToolWindowFactoryState" value="false" />
     <property name="aspect.path.notification.shown" value="true" />
@@ -42,9 +55,9 @@
     <property name="node.js.path.for.package.tslint" value="project" />
     <property name="node.js.selected.package.eslint" value="(autodetect)" />
     <property name="node.js.selected.package.tslint" value="(autodetect)" />
-    <property name="project.structure.last.edited" value="Libraries" />
+    <property name="project.structure.last.edited" value="Artifacts" />
     <property name="project.structure.proportion" value="0.0" />
-    <property name="project.structure.side.proportion" value="0.0" />
+    <property name="project.structure.side.proportion" value="0.2" />
   </component>
   <component name="RecentsManager">
     <key name="CopyClassDialog.RECENTS_KEY">
@@ -107,10 +120,22 @@
       <workItem from="1772462364358" duration="16641000" />
       <workItem from="1772490211061" duration="3258000" />
       <workItem from="1772639877042" duration="7734000" />
+      <workItem from="1772897113388" duration="1874000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="1" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
 </project>

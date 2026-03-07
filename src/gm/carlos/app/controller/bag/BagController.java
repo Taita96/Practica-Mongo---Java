@@ -213,7 +213,7 @@ public class BagController implements ActionListener {
 
     public void loadBagForEdit(Bag bag) {
         this.currentBag = bag;
-
+        System.out.println(bag.getCode());
         bagView.txtCode.setText(bag.getCode());
         bagView.cbModel.setSelectedItem(ModelEnum.valueOf(bag.getModel()));
         bagView.cbStatus.setSelectedItem(Status.valueOf(bag.getStatus()));
@@ -231,7 +231,8 @@ public class BagController implements ActionListener {
         );
 
         if (bag.getSupplierId() != null) {
-            bagView.cbSupplier.setSelectedItem(model.getSupplierService().getById(bag.getSupplierId()));
+            Supplier supplier = model.getSupplierService().getById(bag.getSupplierId());
+            bagView.cbSupplier.setSelectedItem(supplier);
         }
 
         if (bag.getLocationId() != null) {

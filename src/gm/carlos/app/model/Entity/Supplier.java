@@ -44,4 +44,18 @@ public class Supplier {
     public String toString() {
         return "name: " + name + ", contact: '" + contact;
     }
+
+    @Override
+    public boolean equals(Object obj) {
+        if (this == obj) return true;
+        if (!(obj instanceof Supplier)) return false;
+
+        Supplier other = (Supplier) obj;
+        return idSupplier != null && idSupplier.equals(other.idSupplier);
+    }
+
+    @Override
+    public int hashCode() {
+        return idSupplier != null ? idSupplier.hashCode() : 0;
+    }
 }
